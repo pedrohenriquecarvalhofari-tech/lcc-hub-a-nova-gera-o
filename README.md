@@ -1,1 +1,0 @@
-# lcc-hub-a-nova-gera-o
